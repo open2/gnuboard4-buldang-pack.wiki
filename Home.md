@@ -1,0 +1,1 @@
+Welcome to the gnuboard4-buldang-pack wiki!
